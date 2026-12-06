@@ -1,0 +1,10 @@
+numpy
+opencv-python
+onnxruntime>=1.20,<2
+Pillow
+psutil
+torch
+ultralytics
+transformers==4.46.3
+sentencepiece
+protobuf

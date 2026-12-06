@@ -1,0 +1,14 @@
+.venv/
+runtime/
+__pycache__/
+*.pyc
+*.zip
+*.pth
+*.pt
+*.safetensors
+models/
+logs/
+temp/
+.aivc-install-id
+network_access_settings.json
+Learned Information File.json
