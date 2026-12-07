@@ -40,6 +40,8 @@ These are practical recommendations, not measured universal minimums:
 
 The current DDColor runtime accelerates on supported **NVIDIA CUDA** GPUs. AMD/Intel graphics do not imply equivalent acceleration; the colorizer may run on CPU instead, much more slowly. Older/integrated GPUs, limited VRAM, unsupported architectures/drivers or low RAM may prevent processing. Use Tiny, smaller output and a short test first. CPU use is capped at at most 12 threads; more installed cores do not remove GPU/memory limits.
 
+On CUDA, the colorizer uses a bounded OpenCV thread pool and reuses per-frame edge masks during stabilization and color-gap repair. The existing motion and boundary checks remain in place. Speed gains vary with the video, hardware, model and settings.
+
 ## What is included
 
 **DDColor Tiny, Large and Artistic:** three separately installed checkpoints with different estimated colors.
